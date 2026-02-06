@@ -41,7 +41,7 @@ public class MainMacroScreen extends Screen {
 
         addDrawableChild(serverMacrosButton = createButton(serverMacros, guiLeft - 100, guiTop / 2 + 35, 200, 20, () -> new ServerMacroScreen(this)));
 
-        addDrawableChild(createUrlButton(discordLink, guiLeft - 100, guiTop / 2 + 70, 200, 20, "https://discord.gg/xTqj3ZSeH4"));
+        addDrawableChild(createUrlButton(discordLink, guiLeft - 100, guiTop / 2 + 70, 200, 20, "https://discord.gg/t8ZNSD9tPj"));
 
         super.init();
     }

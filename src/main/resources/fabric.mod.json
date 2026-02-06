@@ -5,7 +5,8 @@
 	"name": "Macro Keybinds",
 	"description": "create macros in order to execute a task faster",
 	"authors": [
-		"Thomas7520"
+		"Thomas7520 (original author)",
+		"NetheriteHoe69 (current maintainer of fork)"
 	],
 	"contact": {
 		"homepage": "",
@@ -22,8 +23,8 @@
 	"mixins": [
 	],
 	"depends": {
-		"fabricloader": ">=0.15.11",
-		"minecraft": "~1.21.9",
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
 		"java": ">=21",
 		"fabric-api": "*"
 	},

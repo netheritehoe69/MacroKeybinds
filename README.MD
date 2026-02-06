@@ -17,8 +17,10 @@
 
 Welcome to the Macro Keybinds mod. MacroKeybinds is a mod that allows the user to create macros in order to execute a task faster.
 
+**Maintainer note:** This is a community fork maintained by NetheriteHoe69. I am not the original author; full credit for the original MacroKeybinds mod goes to Thomas7520.
 
-_If you encounter a bug, have a question, a suggestion, join my discord: [https://discord.gg/xTqj3ZSeH4](https://discord.gg/xTqj3ZSeH4)_
+
+_If you encounter a bug, have a question, a suggestion, join my discord: [https://discord.gg/t8ZNSD9tPj](https://discord.gg/t8ZNSD9tPj)_
 
  
 
